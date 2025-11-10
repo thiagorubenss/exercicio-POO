@@ -19,7 +19,7 @@ public class App {
         filme2.exibirInformacoes();
 
         //validação
-        filme2.setAnoLancamento(1900);
+        filme1.setAnoLancamento(1900);
         filme2.setAnoLancamento(1900);
     }
 }
